@@ -1,4 +1,7 @@
-Check - a static class similar to the Contract class, but returns a Boolean value instead of throwing an exception. Useful in places where you need to reduce the code due to a single place verification.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Contracts](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/Contracts)
+
+
+[Check](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Check.cs) - a static class similar to the Contract class, but returns a Boolean value instead of throwing an exception. Useful in places where you need to reduce the code due to a single place verification.
 
 The main features of the class:
 * NotNull
