@@ -51,4 +51,17 @@ Contract.MoreOrEqualThan<int, InvalidOperationException>(first, second); // thro
 ```
 
 
+* Is
+```csharp
+int first = 5;
+Contract.Is<ArgumentException>(first == 0); // thrown ArgumentException because first is not 0.
+```
+
+
+* IsNot
+```csharp
+int first = 5;
+Contract.IsNot<ArgumentException>(first == 0); // ok.
+```
+
 * And others
