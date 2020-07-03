@@ -1,4 +1,7 @@
-Range - a class that defines the framework between two values, and allows you to define other values for belonging to a given interval. It can be useful when comparing time intervals, or for checking membership in a number range.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit)
+
+
+[Range](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Range.cs) - a class that defines the framework between two values, and allows you to define other values for belonging to a given interval. It can be useful when comparing time intervals, or for checking membership in a number range.
 
 The main features of the class:
 ```csharp
