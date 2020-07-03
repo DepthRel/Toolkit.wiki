@@ -4,7 +4,7 @@
 [BaseViewModel](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/ViewModels/BaseViewModel.cs) - an abstract class that implements the INotifyPropertyChanged interface. It is primarily intended for inheritance by classes representing the ViewModel wrapper in WPF and UWP.
 
 The main features of the class:
-* OnPropertyChanged
+* [OnPropertyChanged](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/ViewModels/BaseViewModel.cs#L37)
 ```csharp
 private string someProperty;
 
@@ -20,7 +20,7 @@ public string SomeProperty
 ```
 
 
-* SetProperty
+* [SetProperty](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/ViewModels/BaseViewModel.cs#L22)
 ```csharp
 private string someProperty;
 
