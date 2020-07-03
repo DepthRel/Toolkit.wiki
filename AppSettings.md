@@ -1,4 +1,7 @@
-AppSettings - singleton for storing application settings. The main purpose is to store settings and receive data by key.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit)
+
+
+[AppSettings](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/AppSettings.cs) - singleton for storing application settings. The main purpose is to store settings and receive data by key.
 
 The main features of the class:
 ```csharp
