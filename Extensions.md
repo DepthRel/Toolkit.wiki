@@ -4,7 +4,7 @@
 [Extensions](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Sequences/Extensions.cs) - a class for storing methods for working with sequences, as well as similar extension methods.
 
 The main features of the class:
-* Reorder
+* [Reorder](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Sequences/Extensions.cs#L29)
 ```csharp
 var list = new List<int>() { 1, 2, 3, 4, 5 };
 
@@ -13,7 +13,7 @@ var reorderedList = list.Reorder().ToList(); // extension methods
 ```
 
 
-* Swap
+* [Swap](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Sequences/Extensions.cs#L40)
 ```csharp
 int first = 1;
 int second = 20;
