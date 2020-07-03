@@ -1,4 +1,7 @@
-Condition - allows you to build a chain of logical conditions. It can be useful in a large number of conditions, for example, when querying data using EntityFramework. The object of the Condition class is implicitly cast to the bool type.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit)
+
+
+[Condition](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Condition.cs) - allows you to build a chain of logical conditions. It can be useful in a large number of conditions, for example, when querying data using EntityFramework. The object of the Condition class is implicitly cast to the bool type.
 
 The main features of the class:
 * Check
