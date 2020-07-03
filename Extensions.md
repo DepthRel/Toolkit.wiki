@@ -1,4 +1,7 @@
-Extensions - a class for storing methods for working with sequences, as well as similar extension methods.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Sequences](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/Sequences)
+
+
+[Extensions](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Sequences/Extensions.cs) - a class for storing methods for working with sequences, as well as similar extension methods.
 
 The main features of the class:
 * Reorder
