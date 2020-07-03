@@ -1,4 +1,7 @@
-BaseViewModel - an abstract class that implements the INotifyPropertyChanged interface. It is primarily intended for inheritance by classes representing the ViewModel wrapper in WPF and UWP.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[ViewModels](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/ViewModels)
+
+
+[BaseViewModel](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/ViewModels/BaseViewModel.cs) - an abstract class that implements the INotifyPropertyChanged interface. It is primarily intended for inheritance by classes representing the ViewModel wrapper in WPF and UWP.
 
 The main features of the class:
 * OnPropertyChanged
