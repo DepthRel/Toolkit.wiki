@@ -1,4 +1,7 @@
-Contract - a static class that throws exceptions under a negative condition. First of all, it is necessary in those places where the correctness of the condition is critical.
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Contracts](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/Contracts)
+
+
+[Contract](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Contract.cs) - a static class that throws exceptions under a negative condition. First of all, it is necessary in those places where the correctness of the condition is critical.
 
 The main features of the class:
 * NotNull
