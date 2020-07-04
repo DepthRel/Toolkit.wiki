@@ -1,3 +1,4 @@
+* [Home](https://github.com/DepthRel/Toolkit/wiki)
 * [Toolkit](https://github.com/DepthRel/Toolkit/wiki/Toolkit)
   * [Contract](https://github.com/DepthRel/Toolkit/wiki/Contract)
   * [Check](https://github.com/DepthRel/Toolkit/wiki/Check)
