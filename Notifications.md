@@ -1,7 +1,7 @@
 ###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Components](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit.Components)
 
 
-[UI](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit.Components/UI) is a comprehensive user interaction solution from `ViewModel`. It is a set of classes that will initiate a call to UI functions at a higher level of the View, without directly interacting with the View shell.
+[Notifications](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit.Components/Notifications) is a comprehensive user interaction solution from `ViewModel`. It is a set of classes that will initiate a call to UI functions at a higher level of the View, without directly interacting with the View shell.
 
 The main interfaces of the namespace:
 * [IMessage](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit.Components/UI/IMessage.cs) - it has the `Write` method. This method involves simply informing the user with any kind of information.
