@@ -13,5 +13,5 @@ At the time of writing, the library is represented by the following classes:
 * #### [Toolkit Components](https://github.com/DepthRel/Toolkit/wiki/Toolkit-Components)
   #### - [BaseViewModel](https://github.com/DepthRel/Toolkit/wiki/BaseViewModel)
   #### - [RelayCommand](https://github.com/DepthRel/Toolkit/wiki/RelayCommand)
-  #### - [UI](https://github.com/DepthRel/Toolkit/wiki/UI)
+  #### - [Notifications](https://github.com/DepthRel/Toolkit/wiki/Notifications)
 You can read more about the capabilities of each class on the class page.
