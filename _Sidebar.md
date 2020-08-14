@@ -9,5 +9,5 @@
 * [Toolkit Components](https://github.com/DepthRel/Toolkit/wiki/Toolkit-Components)
   * [BaseViewModel](https://github.com/DepthRel/Toolkit/wiki/BaseViewModel)
   * [RelayCommand](https://github.com/DepthRel/Toolkit/wiki/RelayCommand)
-  * [UI](https://github.com/DepthRel/Toolkit/wiki/UI)
+  * [Notifications](https://github.com/DepthRel/Toolkit/wiki/Notifications)
 * [Source](https://github.com/DepthRel/Toolkit)
