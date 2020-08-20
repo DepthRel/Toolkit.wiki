@@ -10,4 +10,7 @@
   * [BaseViewModel](https://github.com/DepthRel/Toolkit/wiki/BaseViewModel)
   * [RelayCommand](https://github.com/DepthRel/Toolkit/wiki/RelayCommand)
   * [Notifications](https://github.com/DepthRel/Toolkit/wiki/Notifications)
+* [Toolkit UI (WPF)](https://github.com/DepthRel/Toolkit/wiki/Toolkit-UI-(WPF))
+  * [PlaceholderTextBox](https://github.com/DepthRel/Toolkit/wiki/PlaceholderTextBox)
+  * [NumberBox](https://github.com/DepthRel/Toolkit/wiki/NumberBox)
 * [Source](https://github.com/DepthRel/Toolkit)
