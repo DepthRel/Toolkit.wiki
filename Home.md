@@ -17,4 +17,5 @@ At the time of writing, the library is represented by the following classes:
 * #### [Toolkit.UI.WPF](https://github.com/DepthRel/Toolkit/wiki/Toolkit-UI-(WPF))
   #### - [PlaceholderTextBox](https://github.com/DepthRel/Toolkit/wiki/PlaceholderTextBox)
   #### - [NumberBox](https://github.com/DepthRel/Toolkit/wiki/NumberBox)
+  #### - [DialogBox](https://github.com/DepthRel/Toolkit/wiki/DialogBox)
 You can read more about the capabilities of each class on the class page.
