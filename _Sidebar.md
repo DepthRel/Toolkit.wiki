@@ -13,4 +13,5 @@
 * [Toolkit UI (WPF)](https://github.com/DepthRel/Toolkit/wiki/Toolkit-UI-(WPF))
   * [PlaceholderTextBox](https://github.com/DepthRel/Toolkit/wiki/PlaceholderTextBox)
   * [NumberBox](https://github.com/DepthRel/Toolkit/wiki/NumberBox)
+  * [DialogBox](https://github.com/DepthRel/Toolkit/wiki/DialogBox)
 * [Source](https://github.com/DepthRel/Toolkit)
