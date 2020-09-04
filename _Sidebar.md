@@ -14,4 +14,5 @@
   * [PlaceholderTextBox](https://github.com/DepthRel/Toolkit/wiki/PlaceholderTextBox)
   * [NumberBox](https://github.com/DepthRel/Toolkit/wiki/NumberBox)
   * [DialogBox](https://github.com/DepthRel/Toolkit/wiki/DialogBox)
+  * [FontIcon](https://github.com/DepthRel/Toolkit/wiki/FontIcon)
 * [Source](https://github.com/DepthRel/Toolkit)
