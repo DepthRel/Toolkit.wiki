@@ -23,10 +23,10 @@ if (Check.NotMoreOrEqual(first, second)) // true if first is not more and not eq
 ```
 
 
-* [StringNotNullOrWhiteSpace](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Contracts/Check.cs#L60)
+* [StringFilled](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Check.cs#L61)
 ```csharp
 string str = "";
-if (Check.StringNotNullOrWhiteSpace(str)) // false because str is empty
+if (Check.StringFilled(str)) // false because str is empty
 {
 }
 ```
