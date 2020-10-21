@@ -30,10 +30,10 @@ public void Foo(Tower value)
 ```
 
 
-* [StringNotNullOrWhiteSpace](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Contracts/Contract.cs#L74)
+* [StringFilled](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Contract.cs#L141)
 ```csharp
 string str = "string";
-Contract.StringNotNullOrWhiteSpace<ArgumentException>(str);
+Contract.StringFilled<ArgumentException>(str);
 ```
 
 
