@@ -1,7 +1,7 @@
-###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Sequences](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/Sequences)
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit).[Sequences](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit/Sequences)
 
 
-[Extensions](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Sequences/Extensions.cs) - a class for storing methods for working with sequences, as well as similar extension methods.
+[Extensions](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit/Sequences/Extensions.cs) - a class for storing methods for working with sequences, as well as similar extension methods.
 
 The main features of the class:
 * [Reorder](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Sequences/Extensions.cs#L29)
