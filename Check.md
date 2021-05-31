@@ -1,7 +1,7 @@
-###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Contracts](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/Contracts)
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit).[Contracts](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit/Contracts)
 
 
-[Check](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Check.cs) - a static class similar to the Contract class, but returns a Boolean value instead of throwing an exception. Useful in places where you need to reduce the code due to a single place verification.
+[Check](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit/Contracts/Check.cs) - a static class similar to the Contract class, but returns a Boolean value instead of throwing an exception. Useful in places where you need to reduce the code due to a single place verification.
 
 The main features of the class:
 * [NotNull](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Contracts/Check.cs#L10)
@@ -23,7 +23,7 @@ if (Check.NotMoreOrEqual(first, second)) // true if first is not more and not eq
 ```
 
 
-* [StringFilled](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Check.cs#L61)
+* [StringFilled](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit/Contracts/Check.cs#L61)
 ```csharp
 string str = "";
 if (Check.StringFilled(str)) // false because str is empty
