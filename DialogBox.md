@@ -1,10 +1,10 @@
-###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[UI.WPF](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit.UI.WPF).[Controls](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit.UI.WPF/Controls).[DialogBox](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit.UI.WPF/Controls/DialogBox.xaml.cs).[[XAML](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit.UI.WPF/Controls/DialogBox.xaml)]
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit).[UI.WPF](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit.UI.WPF).[Controls](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit.UI.WPF/Controls).[DialogBox](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit.UI.WPF/Controls/DialogBox.xaml.cs).[[XAML](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit.UI.WPF/Controls/DialogBox.xaml)]
 
 
-The [DialogBox](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit.UI.WPF/Controls/DialogBox.xaml.cs) is a way to notify the user about an event occurring in the application, or to request permission for an action. Unlike the standard MessageDialog provided in WPF, this implementation contains many design improvements, as well as the variability of the information contained within the dialog.
+The [DialogBox](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit.UI.WPF/Controls/DialogBox.xaml.cs) is a way to notify the user about an event occurring in the application, or to request permission for an action. Unlike the standard MessageDialog provided in WPF, this implementation contains many design improvements, as well as the variability of the information contained within the dialog.
 
 It is assumed that the configuration of the dialog box will come from code. Configuration example (__*__ _Standard value is the default value if no option was specified_):
-* [Settings](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit.UI.WPF/Controls/DialogBox.xaml.cs)
+* [Settings](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit.UI.WPF/Controls/DialogBox.xaml.cs)
 ```csharp
     Toolkit.UI.WPF.Controls.DialogBox box = new Toolkit.UI.WPF.Controls.DialogBox()
     {
