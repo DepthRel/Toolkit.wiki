@@ -1,7 +1,7 @@
-###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit)
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit)
 
 
-[AppSettings](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/AppSettings.cs) - singleton for storing application settings. The main purpose is to store settings and receive data by key.
+[AppSettings](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit/AppSettings.cs) - singleton for storing application settings. The main purpose is to store settings and receive data by key.
 
 The main features of the class:
 ```csharp
