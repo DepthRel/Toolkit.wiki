@@ -1,7 +1,7 @@
-###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit).[Contracts](https://github.com/DepthRel/Toolkit/tree/master/src/Toolkit/Contracts)
+###### Namespace: [Toolkit](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit).[Contracts](https://github.com/DepthRel/Toolkit/tree/master/Sources/Toolkit/Contracts)
 
 
-[Contract](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Contract.cs) - a static class that throws exceptions under a negative condition. First of all, it is necessary in those places where the correctness of the condition is critical.
+[Contract](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit/Contracts/Contract.cs) - a static class that throws exceptions under a negative condition. First of all, it is necessary in those places where the correctness of the condition is critical.
 
 The main features of the class:
 * [NotNull](https://github.com/DepthRel/Toolkit/blob/d5a71c7d16a3728bb23149a9d81052defcd1f37a/src/Toolkit/Contracts/Contract.cs#L10)
@@ -30,7 +30,7 @@ public void Foo(Tower value)
 ```
 
 
-* [StringFilled](https://github.com/DepthRel/Toolkit/blob/master/src/Toolkit/Contracts/Contract.cs#L141)
+* [StringFilled](https://github.com/DepthRel/Toolkit/blob/master/Sources/Toolkit/Contracts/Contract.cs#L141)
 ```csharp
 string str = "string";
 Contract.StringFilled<ArgumentException>(str);
